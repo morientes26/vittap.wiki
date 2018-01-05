@@ -23,6 +23,6 @@ Webový rezervačný systém pilatesového študia je naprogramovaný v jazyku J
 Využíva sa pipeline aplikačného cloudu Heroku.
 
 ## Hosting stage a produkcie
-Deployment sa vykonáva na platformu Heroku Application cloudu, na ktorom je hosting aj databáza.
+[Deployment](https://github.com/morientes26/vittap/wiki/Deployment) sa vykonáva na platformu Heroku Application cloudu, na ktorom je hosting aj databáza.
 Aplikačný cloud ponúka široké spektrum škalovania aplikácie, ako aj zálohy databázy a monitoring.
  

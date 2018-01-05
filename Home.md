@@ -5,7 +5,8 @@ Webový rezervačný systém pilatesového študia je naprogramovaný v jazyku J
 ## Technológie
 
 ### Frontend vrstva
-ZK framework
+
+* ZK framework
 
 ### Backend vrstva
 

@@ -4,10 +4,10 @@ Webový rezervačný systém pilatesového študia je naprogramovaný v jazyku J
 
 ## Technológie
 
-### frontend vrstva
+### Frontend vrstva
 ZK framework
 
-### backend vrstva
+### Backend vrstva
 
 Spring Data Jpa
 Spring Boot
@@ -15,7 +15,7 @@ Hibernate
 
 ### Perszistentná vrstva
 
-Postgresql produkcne a stage prostredie
+Postgresql produkčné a stage prostredie
 H2 develop prostredie
 
 ## Continue integration

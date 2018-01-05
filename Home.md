@@ -9,14 +9,14 @@ ZK framework
 
 ### Backend vrstva
 
-Spring Data Jpa
-Spring Boot
-Hibernate
+* Spring Data Jpa
+* Spring Boot
+* Hibernate
 
 ### Perszistentná vrstva
 
-Postgresql produkčné a stage prostredie
-H2 develop prostredie
+* Postgresql produkčné a stage prostredie
+* H2 develop prostredie
 
 ## Continue integration
 Využíva sa pipeline aplikačného cloudu Heroku.
